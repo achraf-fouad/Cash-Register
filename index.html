@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cash Register</title>
+        <link rel="stylesheet" href="./styles.css" />
+
+</head>
+<body>
+    <div class="cash-register">
+        <h1 class="title">💰 Cash Register</h1>
+        <p class="subtitle">Calculate your change with precision</p>
+        
+        <div class="price-display">
+            Total: $<span id="price-display">3.26</span>
+        </div>
+        
+        <div class="input-group">
+            <label for="cash">Cash from Customer:</label>
+            <input type="number" id="cash" placeholder="0.00" step="0.01" min="0">
+        </div>
+        
+        <button id="purchase-btn">Purchase</button>
+        
+        <div id="change-due">Enter cash amount and click Purchase</div>
+        
+        <div class="cash-drawer">
+            <div class="drawer-title">💵 Cash in Drawer</div>
+            <div class="drawer-grid" id="drawer-display">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
